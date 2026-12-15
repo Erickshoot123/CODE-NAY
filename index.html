@@ -146,6 +146,7 @@
     Code Nay
   </div>
   <div class="nav-actions">
+    <a class="work-link" href="#work"><span data-i18n="work.nav">Proyectos</span></a>
     <div class="lang-toggle">
       <button class="lang-btn active" data-lang="es">ES</button>
       <button class="lang-btn" data-lang="en">EN</button>
@@ -338,9 +339,35 @@
 <!-- WORK / PROYECTOS -->
 <section class="section wrap reveal" id="work">
   <div class="section-tag" data-i18n="sections.tag3">03 · Proyectos</div>
-  <h2 data-i18n="work.title">Lo que estamos <em>construyendo</em>.</h2>
-  <p class="section-desc" data-i18n="work.subtitle">Code Nay está arrancando y lo decimos sin adornos. Estos son los proyectos en curso y los lugares que siguen abiertos.</p>
-
+  <h2 data-i18n="work.title">Proyectos para <em>negocios locales</em>.</h2>
+  <p class="section-desc" data-i18n="work.subtitle">Sitios web y software a la medida que desarrollamos en Tepic.</p>
+  <div class="cases">
+    <a class="case" href="https://www.anova-mkt.com/" target="_blank" rel="noopener noreferrer">
+      <div class="art anova" aria-hidden="true">
+        <div class="orbit"></div>
+        <img src="anova.png" alt="" loading="lazy">
+      </div>
+      <div class="case-copy">
+        <small><span data-i18n="work.web">Sitio web</span></small>
+        <h3>ANOVA MKT</h3>
+        <p><span data-i18n="work.a">Creamos una página que muestra los resultados de la agencia y ayuda a cada negocio a evaluar si sus servicios encajan con su presupuesto.</span></p>
+        <strong><span data-i18n="work.visit">Visitar sitio</span> <b aria-hidden="true">↗</b></strong>
+      </div>
+    </a>
+    <a class="case" href="https://share.google/7zMGm5vW5wPVA6iC6" target="_blank" rel="noopener noreferrer">
+      <div class="art aguachiles" aria-hidden="true">
+        <div class="orbit"></div>
+        <img src="aguachiles.png" alt="" loading="lazy">
+      </div>
+      <div class="case-copy">
+        <small><span data-i18n="work.pos">Punto de venta</span></small>
+        <h3>Aguachiles del Estado</h3>
+        <p><span data-i18n="work.b">Desarrollamos un punto de venta para registrar pedidos, cobrar e imprimir tickets en el restaurante.</span></p>
+        <strong><span data-i18n="work.map">Ver negocio en Google</span> <b aria-hidden="true">↗</b></strong>
+      </div>
+    </a>
+  </div>
+  <h3 class="other-work" data-i18n="work.other">Otros proyectos</h3>
   <div class="work-grid">
     <article class="work-card">
       <div class="work-thumb" data-thumb="01">
@@ -545,7 +572,7 @@
         entry.target.classList.add('visible');
       }
     });
-  }, { threshold: 0.1 });
+  }, { threshold: 0.01 });
 
   document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
@@ -580,5 +607,7 @@
   }
 </script>
 
+<script defer src="motion.js"></script>
+<script defer src="portfolio.js"></script>
 </body>
 </html>

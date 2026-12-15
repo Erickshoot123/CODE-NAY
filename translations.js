@@ -53,8 +53,16 @@ const translations = {
       ]
     },
     work: {
-      title: "Lo que estamos <em>construyendo</em>.",
-      subtitle: "Code Nay está arrancando y lo decimos sin adornos. Estos son los proyectos en curso y los lugares que siguen abiertos.",
+      nav: "Proyectos",
+      title: "Proyectos para <em>negocios locales</em>.",
+      subtitle: "Sitios web y software a la medida que desarrollamos en Tepic.",
+      web: "Sitio web",
+      pos: "Punto de venta",
+      a: "Creamos una página que muestra los resultados de la agencia y ayuda a cada negocio a evaluar si sus servicios encajan con su presupuesto.",
+      b: "Desarrollamos un punto de venta para registrar pedidos, cobrar e imprimir tickets en el restaurante.",
+      visit: "Visitar sitio",
+      map: "Ver negocio en Google",
+      other: "Otros proyectos",
       items: [
         { kind: "Sistema de reservas", client: "Proyecto piloto", status: "En línea",       title: "Agenda para barbería", desc: "Reservas por barbero, recordatorios automáticos y panel con ingresos del día." },
         { kind: "Punto de venta",      client: "Proyecto piloto", status: "En construcción", title: "POS para cafetería",   desc: "Cobro rápido, control de inventario y corte de caja al cierre del turno." },
@@ -169,8 +177,16 @@ const translations = {
       ]
     },
     work: {
-      title: "What we're <em>building</em>.",
-      subtitle: "Code Nay is just starting out — and we say that without decoration. These are the projects in progress and the spots still open.",
+      nav: "Work",
+      title: "Our work for <em>local businesses</em>.",
+      subtitle: "Websites and custom software we built in Tepic.",
+      web: "Website",
+      pos: "Point of sale",
+      a: "We built a website that showcases the agency’s results and helps businesses see whether its services fit their budget.",
+      b: "We built a point-of-sale system for the restaurant to take orders, process payments and print receipts.",
+      visit: "Visit website",
+      map: "View business on Google",
+      other: "Other projects",
       items: [
         { kind: "Booking system",  client: "Pilot project",    status: "Live",        title: "Barber shop scheduler", desc: "Bookings by barber, automatic reminders, and a daily revenue panel." },
         { kind: "Point of sale",   client: "Pilot project",    status: "In progress", title: "POS for café",          desc: "Fast checkout, inventory control, and end-of-shift reconciliation." },
