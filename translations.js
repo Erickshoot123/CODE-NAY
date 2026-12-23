@@ -62,18 +62,7 @@ const translations = {
       b: "Desarrollamos un punto de venta para registrar pedidos, cobrar e imprimir tickets en el restaurante.",
       services: "Servicios", blog: "Guías", sale: "Toma pedidos, cobra e imprime tickets desde tu mostrador.",
       visit: "Ver proyecto",
-      map: "Ver proyecto",
-      other: "Otros proyectos",
-      items: [
-        { kind: "Sistema de reservas", client: "Proyecto piloto", status: "En línea",       title: "Agenda para barbería", desc: "Reservas por barbero, recordatorios automáticos y panel con ingresos del día." },
-        { kind: "Punto de venta",      client: "Proyecto piloto", status: "En construcción", title: "POS para cafetería",   desc: "Cobro rápido, control de inventario y corte de caja al cierre del turno." },
-        { kind: "Roblox",              client: "Proyecto interno", status: "En construcción", title: "Experiencia en Roblox", desc: "Sistema de progresión, economía interna y guardado de partida para jugadores." }
-      ],
-      open: {
-        title: "Este espacio está libre",
-        desc: "Buscamos los siguientes proyectos para el portafolio. Si el tuyo va aquí, escríbenos y lo platicamos.",
-        cta: "Proponer mi proyecto ↗"
-      }
+      map: "Ver proyecto"
     },
     why: {
       title: "Hecho para <em>ti</em>, sin importar el tamaño de tu negocio.",
@@ -187,18 +176,7 @@ const translations = {
       b: "We built a point-of-sale system for the restaurant to take orders, process payments and print receipts.",
       services: "Services", blog: "Guides (ES)", sale: "Take orders, accept payments and print receipts at the counter.",
       visit: "View project (ES)",
-      map: "View project (ES)",
-      other: "Other projects",
-      items: [
-        { kind: "Booking system",  client: "Pilot project",    status: "Live",        title: "Barber shop scheduler", desc: "Bookings by barber, automatic reminders, and a daily revenue panel." },
-        { kind: "Point of sale",   client: "Pilot project",    status: "In progress", title: "POS for café",          desc: "Fast checkout, inventory control, and end-of-shift reconciliation." },
-        { kind: "Roblox",          client: "Internal project", status: "In progress", title: "Roblox experience",     desc: "Progression system, internal economy, and save data for players." }
-      ],
-      open: {
-        title: "This spot is open",
-        desc: "We're looking for the next projects for our portfolio. If yours belongs here, write us and let's talk.",
-        cta: "Pitch my project ↗"
-      }
+      map: "View project (ES)"
     },
     why: {
       title: "Built for <em>you</em>, whatever the size of your business.",

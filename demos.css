@@ -1,0 +1,83 @@
+/* Ejemplos interactivos. Las medidas relativas mantienen las proporciones en móvil. */
+.demo,.cover{
+  --grid:radial-gradient(ellipse at 48% 49%,#d4ff0019,transparent 70%),radial-gradient(#ffffff18 .9px,transparent 1px) 0 0/17px 17px,#111213;
+  background:var(--grid);border:1px solid #ffffff1f;border-radius:24px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  position:relative;isolation:isolate;overflow:hidden;min-width:0
+}
+.demo{font-size:clamp(14px,1.25vw,17px);min-height:29em;padding:4em 1.8em 1.8em;gap:1.4em}
+.demo-label,.micro,.selection,.led,.bar,.node span{font:500 .74em/1.4 'JetBrains Mono',monospace;letter-spacing:.06em}
+.demo-label{position:absolute;top:1.9em;text-transform:uppercase;color:#d5d5d4}
+.demo-label:before,.led:before{content:'';display:inline-block;background:var(--neon);border-radius:50%;width:7px;height:7px;margin-right:9px}
+.demo button{cursor:pointer;font:500 .85em Inter,Arial,sans-serif;border:1px solid #ffffff24;color:inherit;background:#252529;padding:.82em 1.2em;border-radius:10px;transition:background .2s,color .2s}
+.demo button:hover{border-color:var(--neon)}
+.demo button[aria-pressed=true],.demo .run:hover{background:var(--neon);color:#101010;border-color:var(--neon)}
+.demo .run{border-radius:50px;background:#151614;padding:1em 1.65em}
+.between,.node{display:flex;align-items:center;justify-content:space-between;gap:.6em}
+.surface,.site{background:#18191d;border:1px solid #ffffff2b;box-shadow:0 24px 50px #0006;border-radius:18px;padding:1.45em;width:100%;max-width:28em}
+.surface .between b{font-weight:500;font-size:1.2em}
+.tabs,.hours,.days{display:flex;gap:.5em}
+.surface .tabs,.days{margin:1.5em 0}
+.surface button{flex:1;padding:.82em .4em}
+.orders .surface{min-height:20.8em}
+.orders table{width:100%;font-size:.87em;text-align:left;border-collapse:collapse}
+.orders th{color:#adadb6;font-weight:400;padding-bottom:.55em}
+.orders td{padding:.95em 0;border-top:1px solid #ffffff14}
+.orders td:last-child,.orders th:last-child{text-align:right}
+.orders td:first-child{color:#bbbcbd;font-family:monospace}
+.tag{color:#ffd390;background:#ffb84115;padding:.42em .72em;border-radius:20px;font-size:.88em}
+tr:nth-child(even) .tag{color:var(--neon);background:#d4ff0012}
+.days strong{display:block;font-size:1.35em;margin-top:.4em}
+.hours{display:grid;grid-template-columns:repeat(3,1fr);margin:1em 0 1.3em}
+.micro{text-transform:uppercase;color:#bcbec5}
+.selection{color:var(--neon);font-size:.85em}
+.printer{position:relative;width:90%;max-width:21em;filter:drop-shadow(0 15px 15px #0006)}
+.printer:before{content:'';position:absolute;left:-5%;right:-5%;top:-9px;height:18px;border-radius:20px;background:#050505;box-shadow:0 0 0 5px #404242,inset 0 2px 6px black;z-index:-1}
+.printer{clip-path:inset(-15px -15% -32px)}
+.paper{padding:1.55em 1.7em 2.2em;background:linear-gradient(#cccac0,#faf8ed 6%);color:#1b1b1a;font:500 .87em/1.6 'JetBrains Mono',monospace;mask:linear-gradient(#000 0 0) top/100% calc(100% - 8px) no-repeat,conic-gradient(from 135deg at 50% 0,#000 90deg,transparent 0) bottom/16px 8px repeat-x}
+.receipt-name{text-align:center;font:bold 2em Georgia;margin-bottom:.6em;letter-spacing:-.04em}
+.items{border-block:1px dashed #444;padding:1em 0;margin:1em 0;line-height:2}
+.total{font-size:1.24em}
+.barcode{height:2.2em;width:71%;margin:1.3em auto 0;background:repeating-linear-gradient(90deg,#111 0 2px,transparent 2px 6px,#111 6px 7px,transparent 7px 9px,#111 9px 14px,transparent 14px 16px,#111 16px 19px,transparent 19px 23px)}
+.steps{width:100%;max-width:24em}
+.node{border-radius:12px;border:1px solid #414342;padding:.9em 1.1em;background:#191a1d;font-weight:500;position:relative}
+.node+.node{margin-top:1.35em}
+.node+.node:before{content:'';position:absolute;top:-1.4em;left:2.25em;height:1.4em;border-left:1px dashed var(--neon)}
+.node span,.node b{color:var(--neon)}
+.node b{margin-left:auto}
+.site{padding:0;overflow:hidden;transition:max-width .65s cubic-bezier(.2,.9,.25,1)}
+.bar{background:#292b30;padding:1.1em;text-align:center;position:relative}
+.bar i{position:absolute;left:14px;top:45%;width:6px;height:6px;border-radius:50%;background:#9e9fa1;box-shadow:10px 0 #9e9fa1,20px 0 #9e9fa1}
+.land{background:#e1e6d4;height:15em;position:relative;color:#193c34}
+.land div{position:relative;z-index:1;letter-spacing:-.055em;font:2.5em/1.02 Georgia,serif;padding:.64em}
+.land svg{position:absolute;bottom:0;width:100%;height:88%;left:0}
+.mobile-site .site{max-width:11em}
+.mobile-site .land div{font-size:1.85em}
+.mobile-site .bar i{display:none}
+.cover{height:clamp(155px,15vw,225px);margin-bottom:26px}
+.cover svg{height:100%;width:100%;stroke:var(--neon);fill:#141614;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .4s}
+.cover path{fill:none}
+.cover.ticket path{fill:#161714}
+.catalog a:hover svg{transform:scale(1.08) rotate(-3deg)}
+@media(prefers-reduced-motion:no-preference){
+  .paper{animation:print-ticket 1.25s ease-out}
+  @keyframes print-ticket{from{transform:translateY(-100%)}to{transform:translateY(0)}}
+  .land svg{animation:pan 1.4s ease-out}
+  @keyframes pan{from{transform:translateY(60%)}to{transform:none}}
+  .study .orbit,.catalog .orbit{animation:orbit-in 1.3s ease-out}
+  @keyframes orbit-in{from{rotate:30deg}to{rotate:0deg}}
+}
+@media(max-width:560px){
+  .demo{font-size:clamp(12px,3.55vw,16px);padding-inline:.85em;border-radius:17px;min-height:27em}
+  .surface{padding:1.1em}
+  .demo button{font-size:1em}
+  .orders table{font-size:.95em}
+  .paper{font-size:.94em}
+  .web .tabs button{padding-inline:.85em}
+}
+
+.evaluation progress{display:block;width:100%;height:6px;margin:15px 0 30px;accent-color:#ff813b}
+.inner main .evaluation h3{min-height:5.1em;font-size:clamp(23px,2vw,30px);line-height:1.2}
+.evaluation button:last-child{background:#ff813b;color:#151515}
+.evaluation button:disabled{opacity:.4;cursor:default}
+.evaluation .surface{padding:1.7em}
