@@ -1,0 +1,42 @@
+.metrics .surface,.staff .surface{max-width:29em}
+.revenue span,.numbers,.shift,.presence,.graph span{font-size:.8em;color:#bcbec5}
+.revenue strong{display:block;font-size:2em;font-weight:500;letter-spacing:-.04em}
+.graph{display:flex;gap:1.6%;height:7em;margin:1em 0 2.4em;background:repeating-linear-gradient(0deg,#ffffff12 0 1px,transparent 1px 25%)}
+.graph button{display:flex;justify-content:center;align-items:end;padding:0;position:relative;background:transparent;border:none;flex:1;min-width:0}
+.graph button[aria-pressed=true]{background:none}
+.graph i{width:78%;background:#626666;border-radius:5px 5px 0 0;transform-origin:bottom;transition:background .2s}
+.graph [aria-pressed=true] i{background:var(--neon);box-shadow:0 0 16px #d4ff0024}
+.graph span{position:absolute;top:105%;white-space:nowrap;font-family:monospace}
+.numbers{display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:6px;border-top:1px solid #ffffff21;padding-top:1.2em}
+.numbers b{display:block;color:white;font-size:1.42em;font-weight:500}
+.avatar{border-radius:50%;padding:.65em;background:var(--neon);color:#111;font:600 .85em Arial}
+.shift{margin-top:1.4em;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.shift b{color:white;font-size:1.13em}
+.shift .clock{flex:none;font-size:1em;padding:.8em}
+.presence{margin:.8em 0 2em;color:var(--neon)}
+.staff output{font-size:.85em}
+.staff progress{width:100%;height:7px;accent-color:var(--neon);display:block;margin:1em 0}
+.staff label{display:flex;gap:.85em;align-items:center;cursor:pointer;padding:.94em 0;border-top:1px solid #ffffff19;font-size:.91em}
+.staff input{width:1.2em;height:1.2em;accent-color:var(--neon)}
+.staff input:checked+span{text-decoration:line-through;color:#a7a8ac}
+.handset{padding-top:3.6em}
+.phone{border-radius:2.3em;border:5px solid #090a0b;box-shadow:0 0 0 2px #717276,0 20px 40px #0008;background:#f3f4ea;color:#19291e;width:15.7em;max-width:100%;padding:1em;position:relative}
+.statusbar,.phone-nav{display:flex;align-items:center;justify-content:space-between}
+.statusbar{font:600 .7em Arial;padding:0 .5em}
+.statusbar i{width:33%;background:#090a0b;height:1.4em;border-radius:3em}
+.phone-page{display:flex;flex-direction:column;gap:.47em;height:20.2em;padding:1.05em 0 .9em}
+.phone-page strong{font:1.68em Georgia;letter-spacing:-.045em}
+.phone-page span,.phone-page b,.store{font-size:.83em;display:block}
+.store{font-weight:600;color:#517349}
+.plant{display:grid;place-items:center;background:#dbe5c6;border-radius:.9em;flex:1;min-height:0}
+.plant svg{height:6.5em}
+.phone-page button{margin-top:auto;color:white;background:#193e2b;padding:.85em;font-size:.85em;border-radius:2em}
+.phone-nav{border-top:1px solid #15221722;padding-top:.5em}
+.phone-nav button,.phone-nav button[aria-pressed]{position:relative;border:0;background:none;padding:.4em;color:#536456;font-size:.77em}
+.phone-nav button[aria-pressed=true]{background:#dae9bf;color:#122215}
+.phone-nav svg{display:block;margin:0 auto .3em;width:1.6em;height:1.6em;stroke:currentColor;fill:none;stroke-width:1.7}
+.phone-nav .unread:after{content:'';background:#eb633d;position:absolute;top:.2em;right:20%;width:.7em;height:.7em;border:1px solid white;border-radius:50%}
+.notice{background:white;border-radius:1em;padding:.8em;margin-top:.3em}
+.notice span{margin-top:.35em}
+.phone button:focus-visible{outline-color:#237a58}
+@media(max-width:480px){.handset{font-size:15px}.staff label{font-size:1.05em}.graph span{font-size:.78em}}

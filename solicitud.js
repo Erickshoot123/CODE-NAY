@@ -85,6 +85,33 @@
     "topic": "Guías de software y páginas web para negocios",
     "slug": "blog",
     "options": []
+  },
+  {
+    "slug": "panel-de-administracion",
+    "options": [
+      "Comparar ingresos por periodo",
+      "Filtrar por sucursal",
+      "Exportar reportes"
+    ],
+    "topic": "Panel de administración"
+  },
+  {
+    "slug": "panel-para-empleados",
+    "options": [
+      "Organizar turnos",
+      "Registrar asistencia",
+      "Asignar tareas"
+    ],
+    "topic": "Panel para empleados"
+  },
+  {
+    "slug": "apps-moviles-tipo-nativa",
+    "options": [
+      "Mostrar un catálogo móvil",
+      "Consultar pedidos desde el celular",
+      "Enviar avisos de estado"
+    ],
+    "topic": "App móvil"
   }
 ]
   const query = new URLSearchParams(location.search)
