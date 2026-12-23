@@ -1,35 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://www.codenay.com/</loc>
-    <lastmod>2026-09-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  <url>
-    <loc>https://www.codenay.com/privacidad.html</loc>
-    <lastmod>2026-09-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
+  <url><loc>https://www.codenay.com/</loc></url>
+  <url><loc>https://www.codenay.com/privacidad.html</loc></url>
+  <url><loc>https://www.codenay.com/desarrollo-web-tepic/</loc></url>
+  <url><loc>https://www.codenay.com/software-a-medida-tepic/</loc></url>
+  <url><loc>https://www.codenay.com/puntos-de-venta-tepic/</loc></url>
+  <url><loc>https://www.codenay.com/sistemas-de-reservas/</loc></url>
+  <url><loc>https://www.codenay.com/automatizacion-de-negocios/</loc></url>
+  <url><loc>https://www.codenay.com/proyectos/anova-mkt/</loc></url>
+  <url><loc>https://www.codenay.com/proyectos/aguachiles-del-estado/</loc></url>
+  <url><loc>https://www.codenay.com/blog/cuanto-cuesta-una-pagina-web-en-tepic/</loc></url>
+  <url><loc>https://www.codenay.com/blog/costo-punto-de-venta-restaurante/</loc></url>
+  <url><loc>https://www.codenay.com/blog/automatizar-citas-barberia/</loc></url>
+  <url><loc>https://www.codenay.com/blog/cuando-necesitas-software-a-medida/</loc></url>
+  <url><loc>https://www.codenay.com/proyectos/</loc></url>
+  <url><loc>https://www.codenay.com/blog/</loc></url>
 </urlset>
-
-<!--
-  Tu sitio es de una sola página, por eso aquí va una sola URL.
-  Las secciones (#services, #work) NO se listan: Google las trata
-  como parte de la misma página.
-
-  Cuando agregues páginas nuevas, duplica el bloque <url> así:
-
-  <url>
-    <loc>https://www.codenay.com/proyectos/</loc>
-    <lastmod>2026-10-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  Actualiza <lastmod> cuando cambies el contenido de verdad.
--->

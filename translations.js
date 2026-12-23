@@ -60,8 +60,9 @@ const translations = {
       pos: "Punto de venta",
       a: "Creamos una página que muestra los resultados de la agencia y ayuda a cada negocio a evaluar si sus servicios encajan con su presupuesto.",
       b: "Desarrollamos un punto de venta para registrar pedidos, cobrar e imprimir tickets en el restaurante.",
-      visit: "Visitar sitio",
-      map: "Ver negocio en Google",
+      services: "Servicios", blog: "Guías", sale: "Toma pedidos, cobra e imprime tickets desde tu mostrador.",
+      visit: "Ver proyecto",
+      map: "Ver proyecto",
       other: "Otros proyectos",
       items: [
         { kind: "Sistema de reservas", client: "Proyecto piloto", status: "En línea",       title: "Agenda para barbería", desc: "Reservas por barbero, recordatorios automáticos y panel con ingresos del día." },
@@ -184,8 +185,9 @@ const translations = {
       pos: "Point of sale",
       a: "We built a website that showcases the agency’s results and helps businesses see whether its services fit their budget.",
       b: "We built a point-of-sale system for the restaurant to take orders, process payments and print receipts.",
-      visit: "Visit website",
-      map: "View business on Google",
+      services: "Services", blog: "Guides (ES)", sale: "Take orders, accept payments and print receipts at the counter.",
+      visit: "View project (ES)",
+      map: "View project (ES)",
       other: "Other projects",
       items: [
         { kind: "Booking system",  client: "Pilot project",    status: "Live",        title: "Barber shop scheduler", desc: "Bookings by barber, automatic reminders, and a daily revenue panel." },

@@ -1,6 +1,3 @@
-# Code Nay — robots.txt
-# Le dice a los buscadores qué pueden revisar.
-
 User-agent: *
 Allow: /
 
